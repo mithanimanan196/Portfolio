@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <!-- css file -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/skins/color-1.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- style switcher file -->
+    <link
+      rel="stylesheet"
+      href="css/skins/color-1.css"
+      class="alternate-style"
+      title="color-1"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="css/skins/color-2.css"
+      class="alternate-style"
+      title="color-2"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="css/skins/color-3.css"
+      class="alternate-style"
+      title="color-3"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="css/skins/color-4.css"
+      class="alternate-style"
+      title="color-4"
+      disabled
+    />
+    <link
+      rel="stylesheet"
+      href="css/skins/color-5.css"
+      class="alternate-style"
+      title="color-5"
+      disabled
+    />
+    <link rel="stylesheet" href="css/style-switcher.css" />
+  </head>
+
+  <script>
+    // Animate progress bars on scroll
+    const observerOptions = {
+      threshold: 0.5,
+      rootMargin: "0px 0px -100px 0px",
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("animate");
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll(".skill-card").forEach((card) => {
+      observer.observe(card);
+    });
+  </script>
+
+  <body>
+    <!-- main container start -->
+    <div class="main-container">
+      <!-- Aside start -->
+      <div class="aside">
+        <div class="logo">
+          <a href="#"><span>M</span>anan</a>
+        </div>
+       
+        
+        <div class="nav-toggler">
+          <span></span>
+        </div>
+        <ul class="nav">
+          <li>
+            <a href="#home" class="active"><i class="fa fa-home"></i>Home</a>
+          </li>
+          <li>
+            <a href="#about"><i class="fa fa-user"></i>About </a>
+          </li>
+          <li>
+            <a href="#services"><i class="fa fa-list"></i>Services</a>
+          </li>
+          <li>
+            <a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a>
+          </li>
+          <li>
+            <a href="#contact"><i class="fa fa-comments"></i>Contact</a>
+          </li>
+        </ul>
+
+        
+
+        
+      </div>
+
+      
+
+      
+      <!-- Aside end -->
+      <!-- main content start -->
+      <div class="main-content">
+        <!-- Home section start -->
+        <section class="home section" id="home">
+          <div class="container">
+            <div class="landing-hero">
+              <div class="hero-text">
+                <h1>Hi, I'm <span>Manan Mithani</span></h1>
+                <h2>
+                  <span id="typed-roles"></span>
+                </h2>
+                <p>
+                  I design and build beautiful, modern websites and web apps.<br />
+                  Let's create something amazing together!
+                </p>
+                <a href="#portfolio" class="btn">View My Work</a>
+                <a href="#contact" class="btn hire-me">Contact Me</a>
+              </div>
+              <div class="hero-img">
+                <div class="hero-img-bg">
+                  <img src="imges/photo2.jpg" alt="Manan Mithani" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Home section end -->
+        
+
+
+        <!-- about section start -->
+        <section class="about section" id="about">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>About Me</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="about-content padd-15">
+                <div class="row">
+                  <div class="about-text padd-15 animate-on-scroll">
+                    <h3>I'm Mithani Manan and <span>Web Developer</span></h3>
+                    <p>
+                      I am a proficient web developer with a strong background
+                      in crafting dynamic and user-friendly websites. My
+                      expertise spans various web technologies, including HTML,
+                      CSS, JavaScript, React.js, Node.js, Java, and SQL. My eye
+                      for design and functionality ensures that every project I
+                      undertake not only looks great but also performs
+                      seamlessly. I am passionate about staying updated with the
+                      latest industry trends and continuously improving my
+                      skills. With a commitment to excellence, I consistently
+                      deliver high-quality web solutions that meet client needs
+                      and exceed expectations.
+                    </p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="personal-info padd-15 animate-on-scroll">
+                    <div class="row">
+                      <div class="info-item padd-15">
+                        <p>Birthdate : <span>14 oct 2001</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Age : <span>24</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Degree : <span>B.E - I.T</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Email : <span>mithanimanan196@gmail.com</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>phone: <span>+91 6351883366</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>City : <span>Junagadh</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>State : <span>Gujarat</span></p>
+                      </div>
+                      <div class="info-item padd-15">
+                        <p>Country : <span>India</span></p>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons padd-15">
+                        <a href="CV.html" class="btn">Download CV</a>
+                        <a href="#contact" class="btn hire-me">Contact Me</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- skills section start -->
+                <section class="skills-section animate-on-scroll" id="skills">
+                  <div class="section-title padd-15">
+                    <h2>My Skills</h2>
+                  </div>
+                  <div class="skills-container">
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon html">
+                          <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>HTML</h3>
+                          <div class="skill-level">Expert Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon css">
+                          <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>CSS</h3>
+                          <div class="skill-level">Advanced Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon bootstrap">
+                          <i class="fab fa-bootstrap"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>Bootstrap</h3>
+                          <div class="skill-level">Advanced Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon js">
+                          <i class="fab fa-js"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>JavaScript</h3>
+                          <div class="skill-level">Intermediate Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon php">
+                          <i class="fab fa-php"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>PHP</h3>
+                          <div class="skill-level">Beginner Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon react">
+                          <i class="fab fa-react"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>React.js</h3>
+                          <div class="skill-level">Intermediate Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon node">
+                          <i class="fab fa-node-js"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>Node.js</h3>
+                          <div class="skill-level">Intermediate Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon java">
+                          <i class="fab fa-java"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>Java</h3>
+                          <div class="skill-level">Intermediate Level</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skill-card">
+                      <div class="skill-header">
+                        <div class="skill-icon sql">
+                          <i class="fas fa-database"></i>
+                        </div>
+                        <div class="skill-info">
+                          <h3>SQL</h3>
+                          <div class="skill-level">Intermediate Level</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+                <!-- skills section end -->
+                <div class="row">
+                  <div class="education padd-15">
+                    <h3 class="title">Education</h3>
+                    <div class="row">
+                      <div class="timeline-box padd-15">
+                        <div class="timeline shadow-dark">
+                          <!-- timeline items -->
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> 2022 - 2025
+                            </h3>
+                            <h4 class="timeline-title">
+                              B.Tect in Information and Technology
+                            </h4>
+                            <p class="timeline-text">
+                              -- Gujarat Technological University (GTU)<br /><br />
+                              -- Dr. Subhash Technical Campus - Junagadh
+                              <br /><br />
+                              -- Grade: CGPA 8.39<br /><br />
+                              -- i have complete my B.Tect in Gujarat Technical
+                              Campus(GTU) at Dr. Subhash Technical Campus -
+                              Junagadh
+                            </p>
+                          </div>
+
+                          <!-- timeline items -->
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> 2019 - 2022
+                            </h3>
+                            <h4 class="timeline-title">
+                              Diploma in Computer Engineering
+                            </h4>
+                            <p class="timeline-text">
+                              -- Gujarat Technological University (GTU)<br /><br />
+                              -- Dr. Subhash Technical Campus - Junagadh
+                              <br /><br />
+                              -- Grade: CGPA 8.07<br /><br />
+                              -- i have complete my Diploma in Gujarat Technical
+                              Campus(GTU) at Dr. Subhash Technical Campus -
+                              Junagadh
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- ...existing code... -->
+                  <div class="experience padd-15">
+                    <h3 class="title">Experience</h3>
+                    <div class="row">
+                      <div class="timeline-box padd-15">
+                        <div class="timeline shadow-dark">
+                          <!-- timeline items -->
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i> January 2025 -
+                              ongoing
+                            </h3>
+                            <h4 class="timeline-title">
+                              React.js Intern – Techrover Solution
+                            </h4>
+                            <p class="timeline-text">
+                              During my internship at Techrover Solution, I
+                              worked on real-world web development projects
+                              using React.js. I learned how to build responsive
+                              user interfaces, manage state using hooks, and
+                              integrate APIs. I also improved my skills in HTML,
+                              CSS, JavaScript, and Git while collaborating with
+                              the development team on tasks like bug fixing, UI
+                              improvements, and component-based development.
+                            </p>
+                          </div>
+                          <!-- Add this new experience from CV.html -->
+                          <div class="timeline-item">
+                            <div class="circle-dot"></div>
+                            <h3 class="timeline-date">
+                              <i class="fa fa-calendar"></i>Jan 2024 – Apr 2024
+                            </h3>
+                            <h4 class="timeline-title">
+                              Frontend Web Development Intern – Navodita
+                              Infotech
+                            </h4>
+                            <p class="timeline-text">
+                              At Navodita Infotech, I worked as a frontend
+                              developer intern, where I built responsive and
+                              user-friendly web pages using HTML, CSS,
+                              JavaScript, and Bootstrap. I contributed to UI
+                              design, layout structuring, and improving website
+                              performance. The internship helped me strengthen
+                              my frontend skills and gain hands-on experience in
+                              developing real-time projects while collaborating
+                              with designers and backend developers.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- ...existing code... -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- about section end -->
+
+        <!-- ...after about section end, before service section start... -->
+
+        <!-- service section start -->
+        <section class="service section" id="services">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Services</h2>
+              </div>
+            </div>
+            <div class="row">
+              <!-- services item start-->
+              <div class="service-item padd-15">
+                <div class="service-item-inner animate-on-scroll">
+                  <div class="icon">
+                    <i class="fa fa-palette"></i>
+                  </div>
+                  <h4>Web Design</h4>
+                  <p>
+                    I offer professional Web Design services to create visually
+                    stunning and highly functional websites tailored to your
+                    needs. I am ensures your online presence is both engaging
+                    and user-friendly, driving success for your business.
+                  </p>
+                </div>
+              </div>
+
+              <!-- services item end-->
+
+              <!-- services item start-->
+              <div class="service-item padd-15">
+                <div class="service-item-inner animate-on-scroll">
+                  <div class="icon">
+                    <i class="fa fa-laptop-code"></i>
+                  </div>
+                  <h4>Web Devlopment</h4>
+                  <p>
+                    I offer professional Web Devlopment services to create
+                    visually stunning and highly functional websites tailored to
+                    your needs. I am ensures your online presence is both
+                    engaging and user-friendly, driving success for your
+                    business.
+                  </p>
+                </div>
+              </div>
+
+              <!-- services item end-->
+
+              <!-- services item start-->
+              <div class="service-item padd-15">
+                <div class="service-item-inner animate-on-scroll">
+                  <div class="icon">
+                    <i class="fa fa-react"></i>
+                  </div>
+                  <h4>React Developmentt</h4>
+                  <p>
+                  I offer professional React Development services to create visually stunning and highly functional websites tailored to your needs. I ensure your online presence is user-friendly, driving success for your business.
+                  </p>
+                </div>
+              </div>
+
+              <!-- services item end-->
+            </div>
+          </div>
+        </section>
+
+        <!-- service section end -->
+        <!-- Portfolio section start -->
+        <section class="portfolio section" id="portfolio">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Portfolio</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="portfolio-heading padd-15">
+                <h2>My Last project :</h2>
+              </div>
+            </div>
+            <div class="row">
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p1.png" alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>Post Blog Management</h3>
+                    <p>
+                      This project is a dynamic web application built using
+                      React.js that allows users to manage blog posts
+                      efficiently. It includes features like creating, editing,
+                      updating, and deleting blog entries (CRUD operations). The
+                      application utilizes React components, hooks (like
+                      useState, useEffect), and props for seamless data flow and
+                      state management. The user interface is responsive and
+                      designed for easy content management, showcasing clean
+                      code structure and reusable components.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p2.PNG" alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>E-Commerce website</h3>
+                    <p>
+                      This is a fully functional e-commerce web application
+                      developed using React.js. The website allows users to
+                      browse products, view detailed product pages, add items to
+                      the cart, and manage their orders. The project uses React
+                      components, React Router for navigation, and state
+                      management with hooks like useState and useEffect. The UI
+                      is responsive and user-friendly, designed to provide a
+                      smooth online shopping experience. This project
+                      demonstrates key concepts such as dynamic routing,
+                      conditional rendering, and reusable components.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p3.png" alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>TODO APP</h3>
+                    <p>
+                      This is a simple and responsive ToDo application built
+                      with React.js that helps users manage their daily tasks.
+                      Users can add, edit, mark as completed, and delete tasks.
+                      The app uses React hooks like useState and useEffect for
+                      state management and local storage for saving tasks
+                      persistently. It showcases component-based structure,
+                      real-time updates, and clean UI, making task management
+                      efficient and user-friendly.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p4.png" alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>Facilitate</h3>
+                    <p>
+                      This is a responsive home service provider website
+                      developed using HTML, CSS, JavaScript, and Bootstrap. The
+                      website allows users to explore various home services such
+                      as plumbing, cleaning, electrical work, and more. It
+                      includes interactive sections like service listings,
+                      contact forms, and a responsive navigation bar. Bootstrap
+                      is used to ensure mobile responsiveness, while JavaScript
+                      adds interactivity for features like service filters and
+                      form validations. The design is clean and user-friendly,
+                      making it easy for users to request services.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p5.png" alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>Meera Marriage Hall and Hotel</h3>
+                    <p>
+                      This is a hotel room booking website built using HTML, CSS, JavaScript, and PHP.
+Users can view available rooms, check details, and make online bookings with form validations.
+The site features a responsive design and backend integration for storing booking data in a database.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+
+              <!-- portfolio item start -->
+              <div class="portfolio-item padd-15">
+                <div class="portfolio-item-inner shadow-dark animate-on-scroll">
+                  <div class="portfolio-img">
+                    <img src="imges/p6.png  " alt="" />
+                  </div>
+                  <div class="portfolio-desc">
+                    <h3>Coffee Café Website</h3>
+                    <p>
+                      This is a responsive and visually appealing coffee café
+                      website designed using HTML, CSS, and Bootstrap. It
+                      features sections like menu, about, offers, and contact
+                      with smooth layouts and warm color themes. The design
+                      includes interactive UI elements for a modern and
+                      user-friendly browsing experience.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- portfolio item end -->
+            </div>
+          </div>
+        </section>
+        <!-- Portfolio section end -->
+        <!-- Contact section start -->
+        <section class="contact section " id="contact">
+          <div class="container">
+            <div class="row">
+              <div class="section-title padd-15">
+                <h2>Contact Me</h2>
+              </div>
+            </div>
+            <h3 class="contact-title padd-15">Have You Any Questions ?</h3>
+            <h4 class="contact-sub-title padd-15">I'M AT YOUR SERVICES</h4>
+            <div class="row">
+              <!-- contact item start -->
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-phone"></i></div>
+                <h4>Call us on</h4>
+                <p>+91 6351883366</p>
+              </div>
+              <!-- contact item end -->
+
+              <!-- contact item start -->
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
+                <h4>location</h4>
+                <p>Junagadh, Gujarat</p>
+              </div>
+              <!-- contact item end -->
+
+              <!-- contact item start -->
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-envelope"></i></div>
+                <h4>Email</h4>
+                <p>mithanimanan196@gmail.com</p>
+              </div>
+              <!-- contact item end -->
+
+              <!-- contact item start -->
+              <div class="contact-info-item padd-15">
+                <div class="icon"><i class="fa fa-brands fa-linkedin"></i></fa-brands></div>
+                <h4>DM me on Linkedln</h4>
+                <p>
+                  <a class="m"
+                    href="https://www.linkedin.com/in/manan-mithani/"
+                    >Manan Mithani</a
+                  >
+                </p>
+              </div>
+              <!-- contact item end -->
+            </div>
+            <h3 class="contact-title padd-15">SEND ME AN EMAIL</h3>
+            <h4 class="contact-sub-title padd-15">
+              I'M VERY RESPOSIVE TO MESSAGE
+            </h4>
+            <!-- CONTACT FORM -->
+            <div class="row">
+              <div class="contact-form padd-15">
+                <div class="row">
+                  <div class="form-item col-6 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Name"
+                      />
+                    </div>
+                  </div>
+                  <div class="form-item col-6 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Email"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Subject"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <div class="form-group">
+                      <textarea
+                        class="form-control"
+                        name=""
+                        id=""
+                        placeholder="Message"
+                      ></textarea>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="form-item col-12 padd-15">
+                    <div class="form-group">
+                      <button type="submit" class="btn">Send Message</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <hr>
+                    <div class="social-icons">
+            <div>
+              <a href="https://www.instagram.com/manan_mithani_" target="_blank" title="Instagram"><i class="fa-brands fa-square-instagram" style="color: #e534c4;"></i></a>
+            </div>
+
+        
+
+            <div>
+              <a href="https://www.linkedin.com/in/manan-mithani/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin" style="color: #000279;"></i></a>
+            </div>
+
+            <div>
+                <a href="https://github.com/mithanimanan196" target="_blank" title="GitHub"><i class="fa fab fa-github" style="color: black;"></i></a>
+            </div>
+            <div>
+            
+  <a  href="https://www.facebook.com/Manan Mithani" target="_blank" title="Facebook"><i class="fa-brands fa-facebook" style="color: #2974ff;"></i></a>
+            </div>
+  
+
+  
+  
+</div>
+          </div>
+
+  
+        </section>
+        <!-- Contact section end -->
+      </div>
+
+      <!-- main content end -->
+    </div>
+    <!-- main container end -->
+
+    <!-- style switcher start -->
+    <div class="style-switcher">
+      <div class="style-switcher-toggler s-icon">
+        <i class="fas fa-cog fa-spin"> </i>
+      </div>
+      <div class="day-night s-icon">
+        <i class="fas"></i>
+      </div>
+      <h4>Theme Colors</h4>
+      <div class="colors">
+        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+      </div>
+    </div>
+
+    <!-- style switcher end-->
+
+    <!-- js file -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"
+      integrity="sha512-+2pW8xXU/rNr7VS+H62aqapfRpqFwnSQh9ap6THjsm41AxgA0MhFRtfrABS+Lx2KHJn82UOrnBKhjZOXpom2LQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="js/script.js"></script>
+    <script src="js/style-switcher.js"></script>
+  </body>
+</html>
